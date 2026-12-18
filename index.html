@@ -161,9 +161,9 @@
       <p class="eyebrow">Legal</p>
       <h1>Privacy Policy</h1>
       <p class="dates">
-        <span>Effective <time datetime="2026-12-06">December 6, 2026</time></span>
+        <span>Effective <time datetime="2026-12-18">December 18, 2026</time></span>
         <span aria-hidden="true">·</span>
-        <span>Last updated <time datetime="2026-12-11">December 11, 2026</time></span>
+        <span>Last updated <time datetime="2026-12-18">December 18, 2026</time></span>
       </p>
       <p class="intro">This policy applies to everyone who uses the Sahuji Android app, provided by <strong>New Glitch</strong>. It follows the laws of Nepal, including the <strong>Individual Privacy Act, 2075 (2018)</strong> and the <strong>Electronic Transactions Act, 2063 (2008)</strong>. Questions? Email <a href="mailto:sahuji.support@gmail.com">sahuji.support@gmail.com</a>.</p>
     </header>
@@ -171,11 +171,12 @@
     <div class="summary">
       <h2>In short</h2>
       <ul>
-        <li><strong>Your shop records stay on your phone.</strong> Sales, stock, khata, customers, suppliers and reports are saved only on your phone. Sahuji has no online account, and we cannot see your records.</li>
-        <li><strong>Only Voice Billing uses the internet.</strong> When you tap Voice Billing, a short voice clip is sent to our voice service to turn it into a bill draft. Nothing else from your shop is uploaded.</li>
+        <li><strong>Your shop records are on your phone and in your own Google Drive.</strong> Sales, stock, khata, customers, suppliers and reports are saved on your phone, and a backup copy goes to a hidden Sahuji folder in your own Google Drive. We (New Glitch) cannot see your records.</li>
+        <li><strong>You sign in with Google once.</strong> This is only for the Google Drive backup and to get your shop back on a new phone. After sign-in, Sahuji works without internet.</li>
+        <li><strong>The internet is used only for Google sign-in, Google Drive backup and Voice Billing.</strong> When you tap Voice Billing, a short voice clip is sent to our voice service to turn it into a bill draft.</li>
         <li><strong>Scan Bill reads bills on your phone.</strong> The bill photo is not uploaded.</li>
         <li><strong>No ads, no selling of data, no tracking.</strong></li>
-        <li><strong>Backups are locked (encrypted)</strong> and you choose where to keep them.</li>
+        <li><strong>Backup files you save yourself are locked (encrypted).</strong> The Google Drive backup is protected by your Google account.</li>
       </ul>
     </div>
 
@@ -196,10 +197,11 @@
               <tr><td>Payment QR images (for example eSewa, Khalti, bank QR)</td><td>To show to your customers</td><td>Until you remove them</td></tr>
               <tr><td>Settings, reminders, notification history</td><td>To make the app work the way you set it</td><td>Until you change them or reset the app</td></tr>
               <tr><td>Backup history and the recovery key</td><td>To restore your records</td><td>Until you reset the app or uninstall</td></tr>
+              <tr><td>Your Google account email and name</td><td>To show which Google account keeps your Drive backup</td><td>Until you sign out, reset the app or uninstall</td></tr>
             </tbody>
           </table>
         </div>
-        <p>We (New Glitch) <strong>cannot see, open or copy</strong> any of this. It never leaves your phone unless you share it or export a backup yourself.</p>
+        <p>We (New Glitch) <strong>cannot see, open or copy</strong> any of this. It leaves your phone only as a backup to your own Google Drive (section 5), or when you share it or save a backup file yourself.</p>
       </section>
 
       <section>
@@ -243,10 +245,14 @@
       <section>
         <h2>5. Backups</h2>
         <ul>
-          <li>Backup files are <strong>locked (AES-GCM encryption)</strong> with a recovery key on your phone.</li>
-          <li>You choose where to save or send the backup file. Keep the file and the recovery key safe.</li>
+          <li><strong>Google Drive backup:</strong> after you sign in with Google, Sahuji saves a backup of your shop records (numbers and text, no photos) to a hidden app folder in <strong>your own</strong> Google Drive, a few minutes after changes when there is internet. Only Sahuji can open that folder; it does not show in your normal Drive files. It uses your Google Drive storage, and Google keeps it under Google's own privacy policy.</li>
+          <li>Your phone talks to Google directly. We run no server for your sign-in or backup, and Sahuji keeps no Google password or long-lived Google key.</li>
+          <li>The Drive backup is <strong>not</strong> locked with a recovery key, so you can restore it on a new phone just by signing in with the same Google account. Keep your Google account safe (strong password, 2-step verification).</li>
+          <li>Sahuji keeps the last 7 days of Drive backups and one per month for 2 years, and deletes older ones. To delete all of them, open Google Drive on the web: Settings &gt; Manage apps &gt; Sahuji &gt; Delete hidden app data.</li>
+          <li>Sahuji's use of information received from Google APIs follows the Google API Services User Data Policy, including the Limited Use requirements.</li>
+          <li>Backup files you save yourself are <strong>locked (AES-GCM encryption)</strong> with a recovery key on your phone. You choose where to save or send them. Keep the file and the recovery key safe.</li>
           <li>Supplier bill photos are not included in backups.</li>
-          <li>Google Drive backup, Sahuji cloud backup and Android's own cloud backup are <strong>turned off</strong> for Sahuji.</li>
+          <li>Sahuji cloud backup and Android's own cloud backup are <strong>turned off</strong> for Sahuji.</li>
         </ul>
       </section>
 
@@ -267,7 +273,7 @@
           <li>No selling, renting or sharing of your data for marketing.</li>
           <li>No analytics or crash-reporting tools. The only exception is Google ML Kit's small technical reports described above.</li>
           <li>No location access.</li>
-          <li>No online account and no login.</li>
+          <li>No Sahuji account. You sign in with your own Google account only for the Google Drive backup.</li>
         </ul>
       </section>
 
@@ -279,7 +285,7 @@
           <li><strong>Voice requests:</strong> we do not keep them in a database we can search. Email us if you have a question, and we aim to reply within <strong>15 days</strong>.</li>
           <li><strong>Files you exported or shared</strong> (backups, bills): delete them where you saved or sent them. We cannot reach them.</li>
         </ul>
-        <p>There is no online account, so there is no account to delete.</p>
+        <p>Sahuji has no account of its own to delete. To stop the Google Drive backup, remove Sahuji's access in your Google Account (Security &gt; Third-party apps and services); Sahuji keeps working on your phone and shows that backup is off. To delete the Drive copies, see section 5.</p>
       </section>
 
       <section>
